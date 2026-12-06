@@ -253,4 +253,6 @@ The next hands-on phase is defined in the [Detection Validation Roadmap](lab-pla
 
 ## Maintenance
 
+[Material update index](updates/README.md) · [Latest verified consolidation — 6 December 2026](updates/2026-12-06-financial-threat-watch.md).
+
 A weekly threat watch reviews authoritative reporting for developments that could change the actor ranking, attack models, detection priorities or strategic conclusions. Material changes will be incorporated with source and confidence notes.
