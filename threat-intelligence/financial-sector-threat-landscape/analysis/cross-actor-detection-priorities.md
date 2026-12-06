@@ -340,3 +340,18 @@ Useful measures include:
 3. MITRE ATT&CK: https://attack.mitre.org/
 4. EUR-Lex — Regulation (EU) 2022/2554, Digital Operational Resilience Act: https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32022R2554
 5. Individual actor and campaign sources are listed in their respective profiles.
+
+
+## December 2026 validation extensions
+
+The [verified threat-watch consolidation](../updates/2026-12-06-financial-threat-watch.md) extends priorities 2–5, 7 and 8 without replacing the original ordering. These are proposed detection candidates, not validated alerts.
+
+| Investigative question | Evidence to correlate | Limit |
+|---|---|---|
+| Did application compromise reach cloud resources? | Application child process, service-principal sign-in, vault/database audit, UTC time | Timing alone does not prove a shared actor or AI assistance |
+| Was a trusted management platform abused? | Technician/session ID, endpoint installation, firewall-policy or certificate change, approved ticket | Legitimate administrative tools are not inherently malicious |
+| Did a gateway credential reach a backend? | Gateway credential inventory, issuing-system audit, backend request ID and principal | Platform patching does not invalidate previously exposed secrets |
+| Did a valid signing request match business intent? | Signer, destination, approval ID, transaction ledger and fraud alerts | A valid signature does not prove business approval |
+| Was software delivered during a compromised window? | Updater timestamp, artifact hash, process ancestry and network logs | Current clean vendor state does not exclude historical compromise |
+
+Use authorised synthetic events and normal administrative negative controls; record field availability, join quality and alert latency before claiming coverage.
