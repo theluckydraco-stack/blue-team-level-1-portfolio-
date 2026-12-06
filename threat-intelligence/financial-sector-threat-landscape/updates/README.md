@@ -12,6 +12,8 @@ An update is added only when credible reporting changes or materially strengthen
 
 ## Updates
 
+- [6 December 2026 — Verified August–December consolidation](2026-12-06-financial-threat-watch.md)
+
 - [3 August 2026 — Open-source supply-chain priority and GTIG actor-name changes](2026-08-03-financial-threat-watch.md)
 
 A week with no material change does not require a new project file.
