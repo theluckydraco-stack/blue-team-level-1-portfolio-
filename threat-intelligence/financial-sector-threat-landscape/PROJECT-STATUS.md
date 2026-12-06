@@ -33,7 +33,11 @@
 - Strategic and operational context registers
 - 2023–2026 financial threat timeline
 
-## Latest material update — 3 August 2026
+## Latest material update — 6 December 2026
+
+[Verified August–December consolidation](updates/2026-12-06-financial-threat-watch.md): transaction authorisation, application-to-cloud pivots, privileged management and integration platforms, historical software-delivery evidence and source-specific attribution. Existing rankings retained without a numerical rescore. Detection candidates remain unvalidated; this is a selected consolidation, not an exhaustive incident archive.
+
+## Previous material update — 3 August 2026
 
 The latest review did not change the actor ranking. It strengthened two parts of the project:
 
