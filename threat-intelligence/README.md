@@ -73,4 +73,4 @@ The report explains technical concepts in plain language and connects attacker b
 
 The research and detection design are complete. Laboratory validation is clearly marked as the next stage rather than being claimed as finished work.
 
-[View the Digital Financial Services Threat Landscape](financial-sector-threat-landscape/README.md)
+[View the Digital Financial Services Threat Landscape](https://github.com/theluckydraco-stack/financial-sector-threat-landscape)
