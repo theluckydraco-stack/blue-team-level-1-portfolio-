@@ -1,5 +1,7 @@
 # Digital Financial Services Threat Landscape
 
+> **Project moved:** Active research, documentation and future updates now live in the [standalone repository](https://github.com/theluckydraco-stack/financial-sector-threat-landscape). This directory is retained as a historical snapshot for existing links.
+
 ## Project Status
 
 **Research, strategic assessment and vendor-neutral detection design complete — laboratory validation is the next phase**
