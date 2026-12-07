@@ -17,7 +17,7 @@ Each project documents the objective, tools used, investigation process, finding
 | Domain | Projects | Status |
 |---|---|---|
 | [Phishing Analysis](phishing-analysis/README.md) | [Manual Artifact Extraction](phishing-analysis/manual-artifact-extraction/README.md), [Investigating an Attachment](phishing-analysis/investigating-an-attachment/README.md), [Phishing Response Challenge](phishing-analysis/phishing-response-challenge/README.md) | **Completed** |
-| [Threat Intelligence](threat-intelligence/README.md) | [Financial-Sector Threat Intelligence Sources](threat-intelligence/financial-sector-threat-intelligence-sources/README.md), [MISP Threat Intelligence Platform Lab](threat-intelligence/misp-threat-intelligence-platform-lab/README.md), [Digital Financial Services Threat Landscape](threat-intelligence/financial-sector-threat-landscape/README.md) | **Source research and MISP lab completed; financial detection validation next** |
+| [Threat Intelligence](threat-intelligence/README.md) | [Financial-Sector Threat Intelligence Sources](threat-intelligence/financial-sector-threat-intelligence-sources/README.md), [MISP Threat Intelligence Platform Lab](threat-intelligence/misp-threat-intelligence-platform-lab/README.md), [Digital Financial Services Threat Landscape](https://github.com/theluckydraco-stack/financial-sector-threat-landscape) | **Source research and MISP lab completed; financial detection validation next** |
 | [Digital Forensics](digital-forensics/README.md) | [Forensic Evidence Acquisition and Recovery](digital-forensics/forensic-evidence-acquisition-and-recovery/README.md), [Memory-Based Incident Triage with Volatility](digital-forensics/memory-based-incident-triage/README.md) | **Two operational projects published; Windows artifact reconstruction in progress** |
 | [SIEM](siem/README.md) | [Windows Security Event Account-Activity Investigation](siem/windows-event-log-account-activity-investigation/README.md) | **First operational SIEM investigation published; Splunk and detection work in progress** |
 | Incident Response | Projects to be added | In progress |
@@ -84,7 +84,7 @@ It covers:
 
 The repository clearly separates completed intelligence and detection design from laboratory validation that has not yet been performed.
 
-[View the Threat Intelligence project](threat-intelligence/financial-sector-threat-landscape/README.md)
+[View the Threat Intelligence project](https://github.com/theluckydraco-stack/financial-sector-threat-landscape)
 
 ## Disclaimer
 
